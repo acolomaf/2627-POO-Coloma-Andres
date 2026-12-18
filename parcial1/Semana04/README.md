@@ -1,6 +1,6 @@
 # Sistema de gestión de restaurante
 
-**Estudiante:** Andrés Coloma
+**Estudiante:** Andrés Gilberto Coloma Freire
 
 ## Descripción
 
